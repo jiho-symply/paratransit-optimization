@@ -1,0 +1,65 @@
+{
+  "n_rows_used": 1262382,
+  "n_days_used": 366,
+  "public_holiday_dates_used": [
+    "2024-01-01",
+    "2024-02-09",
+    "2024-02-10",
+    "2024-02-11",
+    "2024-02-12",
+    "2024-03-01",
+    "2024-04-10",
+    "2024-05-05",
+    "2024-05-06",
+    "2024-05-15",
+    "2024-06-06",
+    "2024-08-15",
+    "2024-09-16",
+    "2024-09-17",
+    "2024-09-18",
+    "2024-10-03",
+    "2024-10-09",
+    "2024-12-25"
+  ],
+  "public_holiday_day_count": 18,
+  "total_daily_mean": 3449.1311475409834,
+  "total_daily_p05": 1551.0,
+  "total_daily_p95": 4484.75,
+  "mean_vehicle_occupancy_min": 43.676197432274854,
+  "median_vehicle_occupancy_min": 39.425,
+  "p95_vehicle_occupancy_min": 81.7883141666666,
+  "day_type_mean_daily_total": {
+    "weekday": 4122.06106870229,
+    "weekend": 1753.8653846153845
+  },
+  "service_day_type_mean_daily_total": {
+    "public_holiday": 1511.3333333333333,
+    "regular_weekday": 4279.700404858299,
+    "weekend_nonholiday": 1763.2871287128712
+  },
+  "workday_type_mean_daily_total": {
+    "holiday_or_weekend": 1725.1764705882354,
+    "regular_weekday": 4279.700404858299
+  },
+  "season_mean_daily_total": {
+    "fall": 3380.7252747252746,
+    "spring": 3479.3152173913045,
+    "summer": 3541.2391304347825,
+    "winter": 3393.901098901099
+  },
+  "school_period_mean_daily_total": {
+    "semester": 3461.2430278884462,
+    "vacation": 3422.695652173913
+  },
+  "weekday_to_weekend_mean_ratio": 2.3502722072402613,
+  "regular_weekday_to_holiday_or_weekend_mean_ratio": 2.4807319586262646,
+  "regular_weekday_to_public_holiday_mean_ratio": 2.8317382475904056,
+  "regular_weekday_to_weekend_nonholiday_mean_ratio": 2.4271148669827296,
+  "max_season_to_min_season_mean_ratio": 1.0474791184334111,
+  "semester_to_vacation_mean_ratio": 1.0112622855292581,
+  "recommendation": [
+    "holiday-aware regular_weekday vs holiday_or_weekend stratification is useful",
+    "public_holiday should be tracked separately when enough holiday scenarios are available",
+    "weekday/weekend stratification is useful"
+  ]
+}
