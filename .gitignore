@@ -207,7 +207,3 @@ outputs/model_runs/
 *.mps
 *.sol
 *.log
-
-# Large local datasets / generated preprocessing outputs
-data/raw/
-data/processed/

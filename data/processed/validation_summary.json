@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "row_counts": {
+    "raw_total": 1695539,
+    "special_vehicle_rows": 1528386,
+    "seoul_internal_special_rows": 1410735,
+    "excluded_non_seoul_or_regional_rows": 117651,
+    "reservation_policy_issue_rows_flagged": 140,
+    "completed_valid_rows_final": 1145851,
+    "cancel_included_rows_final": 116531,
+    "boundary_date_excluded_rows": 4,
+    "processed_demand_rows": 1262382
+  },
+  "business_rules": {
+    "advance_definition": "예약* + scheduled next day 07/08/10:00~10 + request within 24h window",
+    "advance_capacity_check": "accepted advance reservations per scheduled date-hour should be <= 100",
+    "pulled_forward_policy": "kept as advance; flagged when dispatch/pickup >=10 minutes before scheduled_time",
+    "advance_cancel_policy": "include only if cancel or dispatch occurred within 60 minutes before requested_time or after requested_time",
+    "service_duration_definition": "dropoff_time - dispatch_time",
+    "scenario_year_filter": "scenario_start_time in [2024-01-01, 2025-01-01)",
+    "seoul_internal_only": true,
+    "same_gu_vehicle_required": true
+  },
+  "advance_slot_capacity_all_accepted": {
+    "slot_count_rows": 1098,
+    "max_accepted_reservation_count": 90,
+    "over_100_slot_count": 0
+  },
+  "advance_slot_capacity_final_demands": {
+    "slot_count_rows": 1098,
+    "max_accepted_reservation_count": 84,
+    "over_100_slot_count": 0
+  },
+  "processed_data_quality": {
+    "unique_scenario_days": 366,
+    "missing_scenario_start_time": 0,
+    "missing_duration": 0,
+    "missing_od": 0,
+    "duration_imputation_share": 0.09231041000267748
+  },
+  "call_type_counts": [
+    {
+      "call_type": "advance",
+      "demand_source": "cancel_included",
+      "count": 3236
+    },
+    {
+      "call_type": "advance",
+      "demand_source": "completed",
+      "count": 57802
+    },
+    {
+      "call_type": "immediate",
+      "demand_source": "cancel_included",
+      "count": 113295
+    },
+    {
+      "call_type": "immediate",
+      "demand_source": "completed",
+      "count": 1088049
+    }
+  ],
+  "schedule_status_counts": [
+    {
+      "schedule_status": "advance_normal",
+      "call_type": "advance",
+      "count": 60080
+    },
+    {
+      "schedule_status": "advance_pulled_forward_actual_service_before_scheduled_time",
+      "call_type": "advance",
+      "count": 958
+    },
+    {
+      "schedule_status": "immediate_no_schedule_used",
+      "call_type": "immediate",
+      "count": 1201232
+    },
+    {
+      "schedule_status": "reservation_not_next_day",
+      "call_type": "immediate",
+      "count": 34
+    },
+    {
+      "schedule_status": "reservation_requested_before_24h_window",
+      "call_type": "immediate",
+      "count": 30
+    },
+    {
+      "schedule_status": "reservation_scheduled_hour_not_07_08_10",
+      "call_type": "immediate",
+      "count": 28
+    },
+    {
+      "schedule_status": "reservation_scheduled_minute_not_near_slot_start",
+      "call_type": "immediate",
+      "count": 20
+    }
+  ],
+  "duration_dispatch_to_dropoff_min": {
+    "count": 1262382,
+    "min": 1.0020499999999999,
+    "p01": 14.011216666666666,
+    "p05": 19.60761916666667,
+    "p25": 29.9263875,
+    "median": 39.425,
+    "p75": 53.33815416666667,
+    "p95": 81.7883141666666,
+    "p99": 105.33317266666653,
+    "max": 239.49471666666668,
+    "mean": 43.676197432274854
+  },
+  "daily_demand_count": {
+    "count": 366,
+    "min": 1322.0,
+    "p01": 1415.85,
+    "p05": 1551.0,
+    "p25": 1904.5,
+    "median": 4211.5,
+    "p75": 4358.5,
+    "p95": 4484.75,
+    "p99": 4558.650000000001,
+    "max": 4599.0,
+    "mean": 3449.1311475409834
+  }
+}
